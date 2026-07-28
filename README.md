@@ -173,7 +173,3 @@ Flutter Developer | AI Student | LLM Engineer
 ---
 
 ⭐ If you find this project useful, feel free to star the repository!
-
-
-لكن لو المشروع قديم وعايزة تحتفظي بالرابط الحالي، سيبيه كما هو واعملي README احترافي فقط.
-```
